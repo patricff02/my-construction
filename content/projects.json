@@ -1,0 +1,29 @@
+[
+  {
+    "title_en": "Family home",
+    "title_my": "မိသားစုနေအိမ်",
+    "place_en": "[LOCATION] · [YEAR]",
+    "place_my": "[LOCATION] · [YEAR]",
+    "text_en": "Two-storey house, built in [X] months.",
+    "text_my": "နှစ်ထပ်အိမ်၊ [X] လအတွင်း ဆောက်လုပ်ခဲ့သည်။",
+    "image": "/images/p1.svg"
+  },
+  {
+    "title_en": "Corner shop and offices",
+    "title_my": "ထောင့်ဆိုင်နှင့် ရုံးခန်းများ",
+    "place_en": "[LOCATION] · [YEAR]",
+    "place_my": "[LOCATION] · [YEAR]",
+    "text_en": "Ground-floor shop with offices above.",
+    "text_my": "အောက်ထပ်တွင် ဆိုင်၊ အပေါ်ထပ်တွင် ရုံးခန်းများ။",
+    "image": "/images/p2.svg"
+  },
+  {
+    "title_en": "Warehouse fit-out",
+    "title_my": "ဂိုဒေါင် မွမ်းမံရေး",
+    "place_en": "[LOCATION] · [YEAR]",
+    "place_my": "[LOCATION] · [YEAR]",
+    "text_en": "New racking, lighting and floor.",
+    "text_my": "စင်အသစ်၊ မီးအလင်းရောင်နှင့် ကြမ်းပြင်အသစ်။",
+    "image": "/images/p3.svg"
+  }
+]

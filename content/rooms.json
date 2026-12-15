@@ -1,0 +1,29 @@
+[
+  {
+    "title_en": "Studio room",
+    "title_my": "စတူဒီယို အခန်း",
+    "status": "sale",
+    "price": "[YOUR PRICE]",
+    "size": "[SIZE]",
+    "location": "[LOCATION]",
+    "image": "/images/r1.svg"
+  },
+  {
+    "title_en": "One-bedroom unit",
+    "title_my": "အိပ်ခန်းတစ်ခန်း",
+    "status": "rent",
+    "price": "[YOUR PRICE]",
+    "size": "[SIZE]",
+    "location": "[LOCATION]",
+    "image": "/images/r2.svg"
+  },
+  {
+    "title_en": "Two-bedroom unit",
+    "title_my": "အိပ်ခန်းနှစ်ခန်း",
+    "status": "sale",
+    "price": "[YOUR PRICE]",
+    "size": "[SIZE]",
+    "location": "[LOCATION]",
+    "image": "/images/r3.svg"
+  }
+]
