@@ -1,0 +1,53 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: site
+    label: Page text and contact details
+    type: file
+    path: content/site.json
+    fields:
+      - {name: company, label: Company name, type: string}
+      - {name: address, label: Address, type: string}
+      - {name: phone, label: Phone (with country code), type: string}
+      - {name: email, label: Email, type: string}
+      - {name: viber, label: Viber number (with country code), type: string}
+      - {name: messenger, label: Messenger page name, type: string}
+      - {name: hero_image, label: Main photo, type: image}
+      - {name: hero_title_en, label: Main headline (English), type: string}
+      - {name: hero_title_my, label: Main headline (Burmese), type: string}
+      - {name: hero_text_en, label: Intro text (English), type: text}
+      - {name: hero_text_my, label: Intro text (Burmese), type: text}
+  - name: projects
+    label: Past projects
+    type: file
+    path: content/projects.json
+    list: true
+    fields:
+      - {name: image, label: Photo, type: image}
+      - {name: title_en, label: Title (English), type: string}
+      - {name: title_my, label: Title (Burmese), type: string}
+      - {name: place_en, label: Place and year (English), type: string}
+      - {name: place_my, label: Place and year (Burmese), type: string}
+      - {name: text_en, label: Short description (English), type: text}
+      - {name: text_my, label: Short description (Burmese), type: text}
+  - name: rooms
+    label: Rooms for sale and rent
+    type: file
+    path: content/rooms.json
+    list: true
+    fields:
+      - {name: image, label: Photo, type: image}
+      - {name: title_en, label: Name (English), type: string}
+      - {name: title_my, label: Name (Burmese), type: string}
+      - name: status
+        label: For sale or for rent
+        type: select
+        options:
+          values:
+            - {value: sale, label: For sale}
+            - {value: rent, label: For rent}
+      - {name: price, label: Price, type: string}
+      - {name: size, label: Size, type: string}
+      - {name: location, label: Location, type: string}
